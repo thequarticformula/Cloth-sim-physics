@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "headband",
+  "version": "${version}",
+  "name": "Wind Headband",
+  "description": "Turns the netherite helmet into a black hachimaki headband whose tails flow in the wind with physics.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.headband.HeadbandMod"],
+    "client": ["dev.headband.client.HeadbandClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
