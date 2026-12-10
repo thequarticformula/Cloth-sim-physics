@@ -9,7 +9,7 @@ import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.renderer.LightTexture;
 import net.minecraft.client.renderer.MultiBufferSource;
-import net.minecraft.client.renderer.RenderType;
+import net.minecraft.client.renderer.rendertype.RenderTypes;
 import net.minecraft.client.renderer.texture.OverlayTexture;
 import net.minecraft.core.BlockPos;
 import net.minecraft.resources.Identifier;
@@ -143,7 +143,7 @@ public class HeadbandClient implements ClientModInitializer {
 
         Vec3 cam = ctx.worldState().cameraRenderState.pos;
         float pt = mc.getDeltaTracker().getGameTimeDeltaPartialTick(false);
-        VertexConsumer vc = buffers.getBuffer(RenderType.entityCutoutNoCull(TAIL_TEXTURE));
+        VertexConsumer vc = buffers.getBuffer(RenderTypes.entityCutoutNoCull(TAIL_TEXTURE));
         PoseStack.Pose pose = matrices.last();
 
         for (Player p : mc.level.players()) {
